@@ -3896,130 +3896,130 @@
         "XCL: пул-реквест от участника, открытый в 20:15 UTC поверх основной ветки, сообщает о появлении запроса учетной записи и юридических меню на экране после примерно 45 секунд черных кадров; навигация возможна с помощью геймпада. Четырехминутный запуск прошел без вылетов. XCL переходит на 5-ю стадию.",
         "Ограничения согласно описанию: одна машина с топовой видеокартой, большинство букв в тексте меню отсутствуют, от 7 до 28 кадров в секунду в меню, тесты не проводились, дальше меню ничего не наблюдалось. Пул-реквест не слит и не проверен.",
         "Видео, упомянутое в последнем обновлении, соответствует этому. В пул-реквесте говорится, что один из последующих экранов отобразился как сплошной цвет, и этот цвет в точности совпадает с зеленым цветом из видео.",
-        "Forecast pulled in to about 3 days."
+        "Прогноз сократился примерно до 3 дней."
       ]
     },
     {
       "t": "2026-11-23T20:11:00Z",
-      "title": "Leonida is further on than its main branch shows",
+      "title": "Leonida продвинулся дальше, чем показывает его основная ветка.",
       "points": [
-        "Leonida: pull requests that are still waiting to be merged show one contributor's build reaching the game's frame loop, with black frames and stand-in pipelines, and another working out why the first interface draw shows nothing. Leonida moves to stage 4. This page now reads Leonida's open pull requests as well as its main branch.",
-        "Leonida: a pull request adds a notice that the project is moving its git hosting to its own server. The official repository was not there yet at 20:10 UTC. The main branch on GitHub has merged nothing since 18:54 UTC.",
-        "five-star-recomp: rectangle lists fixed and the frame loop is now stable at 30 frames per second in two-minute runs. Frames are still black, and the project says the game is waiting in an early splash or loading state.",
-        "Unverified sighting: a screen-share video shows a near-empty first screen with controller prompts, a plain green screen for a few seconds, then the game's legal notices menu. The details fit a real early boot, including Xbox prompts and the green of a movie playing with empty frames. No repository has claimed it, so no project is credited and no stage moves.",
-        "XCL: no commits on its main branch since 18:11 UTC."
+        "Leonida: пул-реквесты, ожидающие слияния, показывают, что сборка одного из участников достигает игрового цикла кадров с черными кадрами и временными конвейерами, а другой участник выясняет, почему первый отрисованный интерфейс ничего не показывает. Leonida переходит на 4-ю стадию. Эта страница теперь считывает открытые пул-реквесты Leonida, а также его основную ветку.",
+        "Leonida: в пул-реквесте добавлено уведомление о том, что проект переносит свой git-хостинг на собственный сервер. Официального репозитория там еще не было в 20:10 UTC. В основной ветке GitHub не было слияний с 18:54 UTC.",
+        "five-star-recomp: списки прямоугольников исправлены, цикл кадров теперь стабилен на 30 кадрах в секунду при двухминутных запусках. Кадры по-прежнему черные, проект сообщает, что игра находится в состоянии ранней заставки или загрузки.",
+        "Неподтвержденные данные: видео с демонстрацией экрана показывает почти пустой первый экран с подсказками контроллера, несколько секунд обычного зеленого экрана, а затем меню с юридической информацией игры. Детали соответствуют реальной ранней загрузке, включая подсказки Xbox и зеленый цвет видео, воспроизводимого с пустыми кадрами. Ни один репозиторий не заявил об этом, поэтому проект не указан, и стадия не меняется.",
+        "XCL: в основной ветке нет коммитов с 18:11 UTC."
       ]
     },
     {
       "t": "2026-11-23T19:57:00Z",
-      "title": "Leonida's main branch has stopped merging; a menu clip is unconfirmed",
+      "title": "Основная ветка Leonida перестала принимать слияния; клип с меню не подтвержден.",
       "points": [
-        "Leonida: no merges into the main branch since 18:54 UTC, after an earlier gap from 17:23 to 18:20. New pull requests keep arriving at several hundred an hour, and their numbers have passed 8,900 while the last one merged is near 6,530. This page reads the main branch, so Leonida may be further on than shown.",
-        "People in the project chats say GitHub is rate limiting Leonida and that it may move its git hosting. Nothing in its repository or on its website confirms a move yet.",
-        "Unconfirmed: a clip said to show the game's legal notices screen running on a PC is being passed around project chats. No repository reports a visible picture yet, and a clip with the same screens posted on 19 November was shown to be fake. It is not counted here.",
-        "XCL and five-star-recomp: no change. Both still run the frame loop on a black screen."
+        "Leonida: слияний в основную ветку не было с 18:54 UTC, после предыдущего перерыва с 17:23 до 18:20. Новые пул-реквесты продолжают поступать со скоростью несколько сотен в час, их количество превысило 8 900, в то время как последний слитый — около 6 530. Эта страница считывает основную ветку, поэтому Leonida может быть продвинутее, чем показано.",
+        "Участники чатов проекта говорят, что GitHub ограничивает скорость Leonida и что проект может сменить git-хостинг. Ни в репозитории, ни на сайте пока нет подтверждения переноса.",
+        "Не подтверждено: в чатах проекта распространяется клип, якобы показывающий экран с юридической информацией игры, запущенный на ПК. Ни один репозиторий пока не сообщает о видимом изображении, а клип с теми же экранами, опубликованный 19 ноября, оказался подделкой. Здесь он не учитывается.",
+        "XCL и five-star-recomp: без изменений. Оба по-прежнему запускают цикл кадров на черном экране."
       ]
     },
     {
       "t": "2026-11-23T19:45:00Z",
-      "title": "Five projects added to the watch list",
+      "title": "Пять проектов добавлены в список наблюдения.",
       "points": [
-        "Added after a wider search: AnyXboxX, Palmwave, PercyScarlett, G6Recomp and Holy-Interoperability. None has shown the game running.",
-        "XCL: a user in its issue tracker reports reproducing the 30 frames per second run on the latest commit, 6,557 frames over 231 seconds, ending in an assert. Nobody there reports a visible picture.",
-        "No project has published a menu, a logo or any visible picture from the game."
+        "Добавлены после расширенного поиска: AnyXboxX, Palmwave, PercyScarlett, G6Recomp и Holy-Interoperability. Ни один из них не показал запуск игры.",
+        "XCL: пользователь в трекере задач сообщает о воспроизведении запуска на 30 кадрах в секунду на последнем коммите: 6 557 кадров за 231 секунду, завершающихся ошибкой assert. Никто там не сообщает о видимом изображении.",
+        "Ни один проект не опубликовал меню, логотип или какие-либо видимые изображения из игры."
       ]
     },
     {
       "t": "2026-11-23T19:30:00Z",
-      "title": "five-star-recomp draws level with XCL",
+      "title": "five-star-recomp сравнивается с XCL",
       "points": [
-        "five-star-recomp: the game now presents frames continuously, about 27,000 in a two-minute run. Every frame is black. The project lists the causes it knows: rectangle lists drawn as one triangle, render-target states and many views.",
-        "XCL: no commits since 18:11. It runs the same loop at a steady 30 frames per second, also black.",
-        "XValkyrie: a commit adds what a newer-kit title needs on the way to its first frame. It names no game and states no result.",
-        "Forecast pulled in by a day, to about 4 days."
+        "five-star-recomp: игра теперь непрерывно выводит кадры, около 27 000 за двухминутный прогон. Каждый кадр черный. Проект перечисляет известные причины: списки прямоугольников, отрисованные как один треугольник, состояния целей рендеринга и множество представлений.",
+        "XCL: коммитов не было с 18:11. Игра крутит тот же цикл стабильно при 30 кадрах в секунду, экран также черный.",
+        "XValkyrie: коммит добавляет то, что нужно тайтлу для новых комплектов разработки на пути к первому кадру. Название игры и результат не указаны.",
+        "Прогноз сократился на день, примерно до 4 дней."
       ]
     },
     {
       "t": "2026-11-23T18:56:00Z",
-      "title": "OpenScarlett presents too, making four",
+      "title": "OpenScarlett также показывает прогресс, итого четыре",
       "points": [
-        "OpenScarlett: a commit reports 34 boot obstacles cleared, up from 17, and the game presenting to a 4K window. It does not describe the picture.",
-        "five-star-recomp: the first frame now records its work with real pipelines and bound descriptors. The graphics card then hangs before a second frame.",
-        "XCL: no commits since 18:11. Leonida: active, with no change to its boot notes."
+        "OpenScarlett: коммит сообщает о 34 устраненных препятствиях при загрузке (ранее было 17), игра выводит изображение в 4K-окно. Описание картинки отсутствует.",
+        "five-star-recomp: первый кадр теперь записывает свою работу с реальными конвейерами и привязанными дескрипторами. Затем видеокарта зависает перед вторым кадром.",
+        "XCL: коммитов не было с 18:11. Leonida: активен, примечания к загрузке без изменений."
       ]
     },
     {
       "t": "2026-11-23T18:40:00Z",
-      "title": "Three projects now present frames",
+      "title": "Три проекта теперь выводят кадры",
       "points": [
-        "five-star-recomp: the game's first present now appears in its own window through a swap chain. Nothing is drawn, and the game then stops in the graphics driver. The project also has a first version of placing textures at the game's own GPU addresses.",
-        "XCL: no commits since 18:11.",
-        "Leonida: merging to its main branch has resumed, with no change to its boot notes."
+        "five-star-recomp: первый кадр игры теперь появляется в собственном окне через цепочку обмена (swap chain). Ничего не отрисовывается, после чего игра останавливается из-за сбоя графического драйвера. Проект также добавил первую версию размещения текстур по собственным GPU-адресам игры.",
+        "XCL: коммитов не было с 18:11.",
+        "Leonida: слияние с основной веткой возобновилось, примечания к загрузке без изменений."
       ]
     },
     {
       "t": "2026-11-23T18:21:00Z",
-      "title": "XCL holds 30 fps on a black screen",
+      "title": "XCL удерживает 30 fps на черном экране",
       "points": [
-        "XCL: the game now runs at a steady 30 frames per second, 1,449 frames in a 60-second test with no crash. The picture is black. Its command lists now really execute; until this change they went through a placeholder.",
-        "TuxBox: on Linux, the game opens its window, starts audio, opens its archives and presents at 3840 by 2160. The window stays black.",
-        "Leonida: no commits to its main branch for an hour."
+        "XCL: игра теперь стабильно выдает 30 кадров в секунду — 1449 кадров за 60-секундный тест без вылетов. Изображение черное. Списки команд теперь действительно выполняются; до этого изменения они проходили через заглушку.",
+        "TuxBox: на Linux игра открывает окно, запускает аудио, открывает архивы и выводит изображение в разрешении 3840 на 2160. Окно остается черным.",
+        "Leonida: в основной ветке нет коммитов в течение часа."
       ]
     },
     {
       "t": "2026-11-23T18:04:00Z",
-      "title": "five-star-recomp reaches its first present",
+      "title": "five-star-recomp достигает первого вызова present",
       "points": [
-        "five-star-recomp: the game now gets through render targets and pipelines to its first present call and into its frame loop. Nothing is drawn or shown yet. It stops in the graphics driver because descriptor heaps are not bound on command lists and resources at the game's own GPU addresses are not real yet.",
-        "XCL: no commits since 17:03. It still stops at about three minutes.",
-        "Leonida: no commits to its main branch since 17:23."
+        "five-star-recomp: игра теперь проходит через рендер-таргеты и конвейеры до первого вызова present и входит в цикл отрисовки кадров. Пока ничего не отрисовывается и не отображается. Процесс останавливается на графическом драйвере, так как кучи дескрипторов не привязаны к спискам команд, а ресурсы по GPU-адресам самой игры еще не являются реальными.",
+        "XCL: нет коммитов с 17:03. По-прежнему останавливается примерно через три минуты.",
+        "Leonida: в основной ветке нет коммитов с 17:23."
       ]
     },
     {
       "t": "2026-11-23T17:13:00Z",
-      "title": "XCL runs for about three minutes",
+      "title": "XCL работает около трех минут",
       "points": [
-        "XCL: the game runs about 3 minutes without a crash, up from 45 seconds. It shows two frames after about 4 seconds, loads roughly 3,500 shaders, then stops at about 183 seconds when five mesh-shader pipelines fail. The frames have not been checked.",
-        "five-star-recomp: now gets past the game's GPU-memory buffers and descriptor heaps, then stops when an invalid call removes the graphics device.",
-        "xbox-emulator: a community project list reports a contributor reaching the game window, graphics device and archives with local patches. This is second-hand; the repository has no new commits."
+        "XCL: игра работает около 3 минут без вылетов (ранее было 45 секунд). Спустя примерно 4 секунды отображаются два кадра, загружается около 3500 шейдеров, затем на 183-й секунде происходит остановка из-за сбоя пяти конвейеров меш-шейдеров. Кадры не проверялись.",
+        "five-star-recomp: теперь проходит через буферы GPU-памяти и кучи дескрипторов, а затем останавливается, когда некорректный вызов приводит к сбою графического драйвера.",
+        "xbox-emulator: в списке общественных проектов сообщается, что один из участников смог запустить окно игры, графическое устройство и архивы с помощью локальных патчей. Информация получена из вторых рук; в репозитории нет новых коммитов."
       ]
     },
     {
       "t": "2026-11-23T16:55:00Z",
-      "title": "A fourth project starts the game",
+      "title": "Четвертый проект запускает игру",
       "points": [
-        "five-star-recomp: the executable starts under its loader and gets through memory setup, archive opening and graphics device setup, then stops before a first frame.",
-        "OpenScarlett: its README now documents 17 cleared boot obstacles. The 587 imports it cites match the count five-star-recomp gives for GTA VI's executable."
+        "five-star-recomp: исполняемый файл запускается через загрузчик, проходит настройку памяти, открытие архивов и инициализацию графического устройства, после чего останавливается перед первым кадром.",
+        "OpenScarlett: в README теперь задокументировано 17 устраненных препятствий при загрузке. 587 импортов, указанных там, совпадают с количеством, которое five-star-recomp приводит для исполняемого файла GTA VI."
       ]
     },
     {
       "t": "2026-11-23T16:37:00Z",
-      "title": "XCL stops crashing",
+      "title": "XCL перестает вылетать",
       "points": [
-        "XCL: the game runs 45 seconds without a crash. Memory use falls from 28.7 GB to 16 or 17 GB and the first frame arrives at 3.6 seconds.",
-        "OpenScarlett: reports clearing 17 early boot obstacles on a retail title, as far as a 4K render target and ray-tracing setup."
+        "XCL: игра работает 45 секунд без вылетов. Потребление памяти падает с 28.7 GB до 16 или 17 GB, а первый кадр появляется через 3.6 секунды.",
+        "OpenScarlett: сообщается о преодолении 17 препятствий при начальной загрузке розничной версии игры, вплоть до рендера в 4K и инициализации трассировки лучей."
       ]
     },
     {
       "t": "2026-11-23T16:17:00Z",
-      "title": "Leonida reaches the graphics device",
+      "title": "Leonida доходит до создания графического устройства",
       "points": [
-        "Leonida: a contributor's local build runs the executable as far as creating the graphics device and its first descriptor heap, then halts on an assert. The main branch has mapped and initialised the file."
+        "Leonida: локальная сборка участника проекта запускает исполняемый файл вплоть до создания графического устройства и его первой кучи дескрипторов, после чего останавливается на ошибке assert. В основной ветке файл уже отображен и инициализирован."
       ]
     },
     {
       "t": "2026-11-23T15:44:00Z",
-      "title": "First frame on a PC",
+      "title": "Первый кадр на ПК",
       "points": [
-        "XCL: the game starts and presents a first frame after 8.3 seconds at 3840 by 2160, then runs out of memory at about 20 seconds while compiling pipelines. Nobody looked at the frame."
+        "XCL: игра запускается и выводит первый кадр через 8.3 секунды в разрешении 3840 на 2160, после чего примерно через 20 секунд заканчивается память во время компиляции конвейеров. Кадр никто не видел."
       ]
     },
     {
       "t": "2026-11-23T14:00:00Z",
       "approx": true,
-      "title": "The executable appears",
+      "title": "Исполняемый файл появился",
       "points": [
-        "The leaker known as CyberLeek publishes the game's main executable, the one file missing from the Xbox build it released on 19 November. Press reports put this about three hours before its own 17:00 UTC deadline."
+        "Инсайдер под псевдонимом CyberLeek публикует основной исполняемый файл игры — единственный файл, отсутствовавший в сборке Xbox, выпущенной 19 ноября. По сообщениям прессы, это произошло примерно за три часа до собственного дедлайна UTC в 17:00."
       ]
     }
   ],
